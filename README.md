@@ -7,22 +7,30 @@
 >Armazenamento de Dados em Arquivo JSON;
 
 *ARQUITETURA DO PROJETO:
-Teste Técnico-QCA/ ->Pasta Raiz
-invoices/ ->Armazenamentos de Arquivos PDF´s
-ingest/ -> Ingestão de Dados
-    |_  
+Teste Técnico-QCA/  ->Pasta Raiz
+invoices/  ->Armazenamentos de Arquivos PDF´s
+ingest/  -> Ingestão de Dados
+
+|_  
         >(__pycache__)
-        >models.py -> modelos pydantic(invoice e  items)
-        >pdf_reader.py -> leitura e scanner dos PDF´s
-        >repository.py ->Armazenamento e Criação do JSON
+        >models.py  -> modelos pydantic(invoice e  items)
+        >pdf_reader.py  -> leitura e scanner dos PDF´s
+        >repository.py  ->Armazenamento e Criação do JSON
+
 analytics/
-    |_  
+
+
+|_  
         >(__pycache__)
         >analytics.py -> Requisitos de Análises Com Panda;
         
+
 database.JSON ->Base de dados local gerada automaticamente;
+
 main.py -> arquivo principal do projeto.
+
 requirements.txt -> dependências do projeto.
+
 README.md -> Documentação.
 
 *TECNOLOGIAS UTILIZADAS:
@@ -88,4 +96,4 @@ no terminal:
             python main.py
 
 ------------------------------------------------------------------------------------------------------------------------
-Desenvolvido por: Victor Nascimento De Freitas, Recife-PE, Dezembro de 2025.
+>Desenvolvido por: Victor Nascimento De Freitas, Recife-PE, Dezembro de 2025.
