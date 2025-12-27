@@ -65,20 +65,26 @@ Listagem de produtos e preços
 
 1-CLONAR O REPOSITÓRIO
 No Terminal:
-            git clone https://github.com/victorfreitas1-dev/TESTE_TECNICO-QCA.git
+            
+             git clone https://github.com/victorfreitas1-dev/TESTE_TECNICO-QCA.git
 
 2-CRIAR E ATIVAR AMBIENTE VIRTUAL
 no terminal:       
-            ¹ python -m venv venv
-
-            ² venv\Scripts\activate
+           
+            python -m venv venv
+            
+            venv\Scripts\activate
 
 3- INSTALAR AS DEPEDENCIAS:
 no Terminal:
+
+            cd TESTE_TECNICO-QCA
+            
             pip install -r requirements.txt
 
 4- EXECUTAR:
 no terminal:
+
             python main.py
 
 ------------------------------------------------------------------------------------------------------------------------
